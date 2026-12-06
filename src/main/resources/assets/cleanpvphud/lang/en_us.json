@@ -1,0 +1,9 @@
+{
+  "key.categories.cleanpvphud.hud": "CleanPvP HUD",
+  "key.cleanpvphud.toggle.showFps": "Toggle FPS Display",
+  "key.cleanpvphud.toggle.showCps": "Toggle CPS Display",
+  "key.cleanpvphud.toggle.showCoords": "Toggle Coordinates",
+  "key.cleanpvphud.toggle.showDirection": "Toggle Direction",
+  "key.cleanpvphud.toggle.showPing": "Toggle Ping",
+  "key.cleanpvphud.toggle.showKeystrokes": "Toggle Keystrokes"
+}

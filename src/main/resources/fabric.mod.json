@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "cleanpvphud",
+  "version": "1.0.0",
+  "name": "CleanPvP HUD",
+  "description": "Clean all-in-one HUD: FPS, CPS, coordinates, direction, ping, keystrokes. Lightweight FPS/PVP helper for SMP.",
+  "environment": "client",
+  "entrypoints": {
+    "main": [
+      "com.example.cleanpvphud.CleanPvpHudMod"
+    ],
+    "client": [
+      "com.example.cleanpvphud.CleanPvpHudClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
